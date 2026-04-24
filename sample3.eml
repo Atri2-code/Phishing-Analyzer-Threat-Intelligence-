@@ -1,0 +1,12 @@
+From: noreply@amazon.com
+To: customer@example.com
+Subject: Your Amazon order has shipped
+Date: Wed, 16 Apr 2025 08:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html
+
+<html><body>
+<p>Your order 113-4829301-2938471 has shipped and will arrive by Thursday.</p>
+<p>Track your package: <a href="https://www.amazon.com/gp/your-account/ship-track?id=113">Track Order</a></p>
+<p>Thank you for shopping with Amazon.</p>
+</body></html>

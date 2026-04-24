@@ -1,0 +1,14 @@
+From: security-alert@paypa1.com
+To: victim@company.com
+Subject: Urgent: Your account has been suspended
+Date: Mon, 14 Apr 2025 09:23:11 +0000
+MIME-Version: 1.0
+Content-Type: text/html
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Your PayPal account has been suspended due to suspicious activity.</p>
+<a href="http://paypa1-secure-login.xyz/verify?token=abc123">Verify Now</a>
+<p>If you do not verify within 24 hours your account will be permanently closed.</p>
+<p>PayPal Security Team</p>
+</body></html>

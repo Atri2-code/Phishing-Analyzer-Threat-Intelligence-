@@ -1,0 +1,13 @@
+From: it-helpdesk@micros0ft-support.net
+To: employee@targetcorp.com
+Subject: Action Required: Microsoft 365 Password Expiry Notice
+Date: Tue, 15 Apr 2025 11:05:44 +0000
+MIME-Version: 1.0
+Content-Type: text/html
+
+<html><body>
+<p>Your Microsoft 365 password will expire in 24 hours.</p>
+<p>Click here to reset: <a href="https://m1crosoft-365.login-reset.ru/auth?user=employee@targetcorp.com">Reset Password</a></p>
+<p>Attachment: password_reset_instructions.exe</p>
+<p>IT Support Team</p>
+</body></html>
